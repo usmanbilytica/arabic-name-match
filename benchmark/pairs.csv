@@ -1,0 +1,120 @@
+name_a,name_b,same_person,category
+محمد بن عبدالله القحطاني,Mohammed Abdullah Al-Qahtani,1,cross_script
+فهد بن سعد الدوسري,Fahad Saad Al-Dosari,1,cross_script
+نورة عبدالعزيز المطيري,Noura Abdulaziz Al-Mutairi,1,cross_script
+عبدالرحمن خالد الشهري,Abdulrahman Khalid Al-Shehri,1,cross_script
+سارة ناصر العتيبي,Sarah Nasser Al-Otaibi,1,cross_script
+يوسف إبراهيم الزهراني,Yousef Ibrahim Al-Zahrani,1,cross_script
+خالد سلطان الغامدي,Khaled Sultan Al-Ghamdi,1,cross_script
+مريم علي الحربي,Maryam Ali Al-Harbi,1,cross_script
+تركي بندر الشمري,Turki Bandar Al-Shammari,1,cross_script
+فيصل منصور العنزي,Faisal Mansour Al-Anazi,1,cross_script
+عائشة حمد السبيعي,Aisha Hamad Al-Subaie,1,cross_script
+سلمان عبدالمحسن العسيري,Salman Abdulmohsen Al-Asiri,1,cross_script
+هند ماجد المالكي,Hind Majed Al-Malki,1,cross_script
+ريم سعيد الجهني,Reem Saeed Al-Juhani,1,cross_script
+عمر عثمان اليامي,Omar Othman Al-Yami,1,cross_script
+حسين علي الخالدي,Hussain Ali Al-Khalidi,1,cross_script
+بدر نايف الرويلي,Bader Naif Al-Ruwaili,1,cross_script
+لطيفة راشد الكعبي,Latifa Rashid Al-Kaabi,1,cross_script
+زايد سيف المزروعي,Zayed Saif Al-Mazrouei,1,cross_script
+حمدان محمد المنصوري,Hamdan Mohammed Al-Mansoori,1,cross_script
+Mohammed Abdullah Al-Qahtani,MOHAMAD ABDULLA ALQAHTANI,1,latin_spelling
+Muhammad Abdulrahman Al Ghamdi,Mohamed Abdelrahman El-Ghamdi,1,latin_spelling
+Fahad Al-Dosari,Fahd Aldossary,1,latin_spelling
+Khalid Al-Otaibi,Khaled Otaiby,1,latin_spelling
+Yousef Al-Shehri,Youssef Alshahri,1,latin_spelling
+Abdulaziz Al-Mutairi,Abdul Aziz Al Mutairy,1,latin_spelling
+Saeed Al-Zahrani,Said Alzahrany,1,latin_spelling
+Hussain Al-Harbi,Hussein Harby,1,latin_spelling
+Othman Al-Yami,Uthman Al Yami,1,latin_spelling
+Sulaiman Al-Rashidi,Suleiman Al-Rasheedi,1,latin_spelling
+Noura Al-Qahtani,Nourah Al-Kahtani,1,latin_spelling
+Aisha Al-Subaie,Ayesha Al-Subaiei,1,latin_spelling
+Ibrahim Al-Juhani,Ebrahim Al-Johani,1,latin_spelling
+Mustafa Al-Shammari,Mostafa Al-Shamari,1,latin_spelling
+Abdulmajeed Al-Anazi,Abdulmajid Al-Enezi,1,latin_spelling
+Mansour Al-Malki,Mansoor Al-Maliki,1,latin_spelling
+Faisal Al-Asiri,Faysal Al-Aseeri,1,latin_spelling
+Maryam Al-Harbi,Mariam Al-Harbi,1,latin_spelling
+Usama Al-Ghamdi,Osama Al-Ghamedi,1,latin_spelling
+Eisa Al-Dosari,Issa Al-Dossary,1,latin_spelling
+محمد عبدالله سعد القحطاني,Mohammed Al-Qahtani,1,structure
+Fahad bin Saad bin Mohammed Al-Dosari,Fahad Saad Al-Dosari,1,structure
+عبد الرحمن خالد,عبدالرحمن خالد,1,structure
+Abd Al Rahman Al Shehri,Abdulrahman Al-Shehri,1,structure
+Abdel Aziz bin Fahad,Abdulaziz Fahad,1,structure
+نورة بنت عبدالله المطيري,نورة عبدالله المطيري,1,structure
+Khalid Mohammed Ali Al-Ghamdi,Khalid Ali Al-Ghamdi,1,structure
+Turki Al Saud,تركي آل سعود,1,structure
+Abu Bakr Al-Harbi,Abubakr Al-Harbi,1,structure
+Saad Mohammed,Saad Mohammed Al-Shehri,1,structure
+أحمد محمد,احمد محمد,1,arabic_orthography
+فاطمة علي,فاطمه علي,1,arabic_orthography
+مُحَمَّد عَبْدُالله,محمد عبدالله,1,arabic_orthography
+إبراهيم سالم,ابراهيم سالم,1,arabic_orthography
+عيسى موسى,عيسي موسي,1,arabic_orthography
+عائشة سعد,عايشة سعد,1,arabic_orthography
+مـحـمـد الـغـامـدي,محمد الغامدي,1,arabic_orthography
+أسامة الحربي,اسامه الحربي,1,arabic_orthography
+آمنة يوسف,امنة يوسف,1,arabic_orthography
+مؤمن خالد,مومن خالد,1,arabic_orthography
+محمد عبدالله القحطاني,محمد عبدالرحمن القحطاني,0,hard_negative
+Mohammed Saad Al-Ghamdi,Mahmoud Saad Al-Ghamdi,0,hard_negative
+Saad Ali Al-Otaibi,Saud Ali Al-Otaibi,0,hard_negative
+Ahmed Hassan,Ahmad Hussain,0,hard_negative
+Turki Al-Rasheed,Turki Al-Rashidi,0,hard_negative
+Hamad Al-Harbi,Hamid Al-Harbi,0,hard_negative
+Ahmed Al-Zahrani,Hamad Al-Zahrani,0,hard_negative
+Salem Al-Shehri,Saleh Al-Shehri,0,hard_negative
+Khalid Al-Mutairi,Khalil Al-Mutairi,0,hard_negative
+Khalid Al-Mutairi,Khalaf Al-Mutairi,0,hard_negative
+Fahad Al-Dosari,Faisal Al-Dosari,0,hard_negative
+Nasser Al-Qahtani,Nawaf Al-Qahtani,0,hard_negative
+Abdullah Al-Ghamdi,Abdulaziz Al-Ghamdi,0,hard_negative
+Abdulrahman Al-Anazi,Abdulrahim Al-Anazi,0,hard_negative
+Majed Al-Harbi,Maher Al-Harbi,0,hard_negative
+Omar Al-Shammari,Amr Al-Shammari,0,hard_negative
+Noura Al-Otaibi,Noor Al-Otaibi,0,hard_negative
+Sara Al-Malki,Salma Al-Malki,0,hard_negative
+Mohammed Al-Zahrani,Mohammed Al-Shahrani,0,hard_negative
+Mohammed Al-Qahtani,Mohammed Al-Qarni,0,hard_negative
+Fahad Al-Shehri,Fahad Al-Shahrani,0,hard_negative
+Yousef Al-Otaibi,Younis Al-Otaibi,0,hard_negative
+Hussam Al-Harbi,Hisham Al-Harbi,0,hard_negative
+Faris Al-Juhani,Firas Al-Juhani,0,hard_negative
+Mohammed Abdullah Al-Qahtani,Abdullah Mohammed Al-Qahtani,0,hard_negative
+فهد سعد الدوسري,سعد فهد الدوسري,0,hard_negative
+خالد عبدالله الغامدي,Khaled Abdullah Al-Zahrani,0,hard_negative
+سلطان ناصر العتيبي,Sultan Nasser Al-Mutairi,0,hard_negative
+يوسف إبراهيم,Ibrahim Yousef,0,hard_negative
+Hatem Al-Faraj,حاتم الفرج,1,unknown_names
+Basel Al-Muhanna,باسل المهنا,1,unknown_names
+Nizar Al-Jasser,نزار الجاسر,1,unknown_names
+Bilal Al-Rajhi,بلال الراجحي,1,unknown_names
+Ghanem Al-Turki,غانم التركي,1,unknown_names
+Dhafer Al-Shahrani,ظافر الشهراني,1,unknown_names
+Mutlaq Al-Otaibi,مطلق العتيبي,1,unknown_names
+Shadi Al-Hamad,شادي الحمد,1,unknown_names
+Shahad Al-Mutairi,شهد المطيري,1,unknown_names
+Afnan Al-Ghamdi,أفنان الغامدي,1,unknown_names
+Bushra Al-Harbi,بشرى الحربي,1,unknown_names
+Wejdan Al-Qahtani,وجدان القحطاني,1,unknown_names
+Haya Al-Saud,هيا آل سعود,1,unknown_names
+Joud Al-Shehri,جود الشهري,1,unknown_names
+Luay Al-Sharif,لؤي الشريف,1,unknown_names
+Hatim Al-Faraj,Hatem Alfaraj,1,unknown_names
+Bassel Al Muhanna,Basel Almuhanna,1,unknown_names
+Nezar Al-Jaser,Nizar Al-Jasser,1,unknown_names
+Ghanim Al Turki,Ghanem AlTurki,1,unknown_names
+Thafer Al-Shahrani,Dhafer Al-Shahrani,1,unknown_names
+Ammar Al-Harbi,Amer Al-Harbi,0,unknown_names
+Bilal Al-Rajhi,Hilal Al-Rajhi,0,unknown_names
+Hatem Al-Faraj,Hazem Al-Faraj,0,unknown_names
+Shadi Al-Hamad,Hadi Al-Hamad,0,unknown_names
+Basel Al-Muhanna,Badr Al-Muhanna,0,unknown_names
+Nizar Al-Jasser,Nizar Al-Jabri,0,unknown_names
+Ghanem Al-Turki,Ghanem Al-Tamimi,0,unknown_names
+Haya Al-Saud,Hala Al-Saud,0,unknown_names
+Shahad Al-Mutairi,Shahd Al-Mutairi,1,unknown_names
+Luay Al-Sharif,Loay Al Shareef,1,unknown_names
